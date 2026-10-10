@@ -57,4 +57,4 @@ Here are some ideas to get you started:
 
 **📇 Contact**
 
-![Discord](https://img.shields.io/badge/Serafin%233535-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white)
+![Discord](https://img.shields.io/badge/Serafinowy-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white)
