@@ -50,15 +50,9 @@ Here are some ideas to get you started:
 
 [![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](#)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)](#)
-![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white)
-
-<!--
-**🛠️ Frameworks**
-**💻 IDEs**
-**⚙️ Others**
--->
+![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?&logo=cmake&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?&logo=Gradle&logoColor=white)
 
 **📇 Contact**
 
-![Discord](https://img.shields.io/badge/Serafinowy-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white)
+[![Discord](https://img.shields.io/badge/Serafinowy-%235865F2.svg?&logo=discord&logoColor=white)](#)
